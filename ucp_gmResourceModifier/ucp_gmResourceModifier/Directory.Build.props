@@ -20,7 +20,7 @@
     <PackageReference Include="lua" Version="5.4.6" />
 
     <!-- Not strictly required -->
-    <PackageReference Include="UnofficialCrusaderPatch3" Version="3.0.7" />
+    <PackageReference Include="UnofficialCrusaderPatch3" Version="3.*" />
 
   </ItemGroup>
 </Project>
